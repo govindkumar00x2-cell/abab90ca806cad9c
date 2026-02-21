@@ -1,0 +1,482 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:28.90,0:00:31.14,Default,,0,0,0,,Em biết không?\NAnh nghĩ anh không cần đội thứ này nữa.
+Dialogue: 0,0:00:31.22,0:00:33.26,Default,,0,0,0,,Sao vậy?\NEm tưởng nó giúp anh gặp may.
+Dialogue: 0,0:00:33.34,0:00:35.46,Default,,0,0,0,,Phải, đúng thế, nhưng giờ không vui nữa.
+Dialogue: 0,0:00:35.58,0:00:37.10,Default,,0,0,0,,Thấy không? Nhìn nhé.
+Dialogue: 0,0:00:41.98,0:00:43.42,Default,,0,0,0,,Đấy.
+Dialogue: 0,0:00:43.50,0:00:45.06,Default,,0,0,0,,Chờ-an-chan-sắc-chán.
+Dialogue: 0,0:00:45.14,0:00:46.38,Default,,0,0,0,,Anh nói gì vậy?
+Dialogue: 0,0:00:46.46,0:00:48.02,Default,,0,0,0,,Đúng là tờ-uyết-tuyết-nặng-tuyệt!
+Dialogue: 0,0:00:48.14,0:00:50.90,Default,,0,0,0,,Một tuần trước thì đúng thế,\Nnhưng giờ chán rồi.
+Dialogue: 0,0:00:50.98,0:00:52.14,Default,,0,0,0,,Chắc là anh sẽ vứt nó đi.
+Dialogue: 0,0:00:52.26,0:00:53.10,Default,,0,0,0,,Đừng vứt đi!
+Dialogue: 0,0:00:53.18,0:00:55.22,Default,,0,0,0,,Giờ bố đang rất cần may mắn đấy.
+Dialogue: 0,0:00:55.30,0:00:57.78,Default,,0,0,0,,Suốt năm tháng qua,\Nbố đã cố đăng kí trò{\i1} Thắng hay thua,{\i0}
+Dialogue: 0,0:00:57.86,0:00:59.58,Default,,0,0,0,,nhưng họ không chịu trả lời.
+Dialogue: 0,0:00:59.70,0:01:02.54,Default,,0,0,0,,Bố sẽ không được tham gia\Ndù có mũ hay không.
+Dialogue: 0,0:01:03.18,0:01:04.86,Default,,0,0,0,,Có chương trình\N{\i1}Dù có mũ hay không {\i0}à?
+Dialogue: 0,0:01:05.06,0:01:06.42,Default,,0,0,0,,Bố muốn đúng không?
+Dialogue: 0,0:01:06.50,0:01:07.54,Default,,0,0,0,,Bố giữ đi.
+Dialogue: 0,0:01:10.38,0:01:11.22,Default,,0,0,0,,A-lô?
+Dialogue: 0,0:01:11.90,0:01:12.78,Default,,0,0,0,,Thật sao?
+Dialogue: 0,0:01:13.58,0:01:14.70,Default,,0,0,0,,Ngày mai ư?
+Dialogue: 0,0:01:14.82,0:01:16.90,Default,,0,0,0,,Cảm ơn chương trình{\i1} Thắng hay thua!{\i0}
+Dialogue: 0,0:01:17.34,0:01:19.58,Default,,0,0,0,,Chiếc mũ này thật tuyệt vời!
+Dialogue: 0,0:01:19.66,0:01:21.94,Default,,0,0,0,,Được rồi, cũng ấn tượng thật,
+Dialogue: 0,0:01:22.02,0:01:23.46,Default,,0,0,0,,nhưng đừng xúc động thế.
+Dialogue: 0,0:01:23.54,0:01:26.66,Default,,0,0,0,,Không đời nào cái mũ bằng giấy bạc đó\Nlại chịu trách nhiệm cho...
+Dialogue: 0,0:01:26.74,0:01:27.70,Default,,0,0,0,,Richard! Anh làm gì...
+Dialogue: 0,0:01:29.54,0:01:30.42,Default,,0,0,0,,A-lô?
+Dialogue: 0,0:01:30.70,0:01:32.26,Default,,0,0,0,,Phỏng vấn ư? Ngày mai sao?
+Dialogue: 0,0:01:32.58,0:01:34.54,Default,,0,0,0,,Để thăng chức và tăng lương ư?
+Dialogue: 0,0:01:36.66,0:01:37.78,Default,,0,0,0,,Gì vậy nhỉ?
+Dialogue: 0,0:01:37.86,0:01:41.18,Default,,0,0,0,,Âm thanh ngày tận thế\Ncủa nhà Watterson.
+Dialogue: 0,0:01:41.26,0:01:42.46,Default,,0,0,0,,TRƯỜNG TRUNG HỌC ELMORE
+Dialogue: 0,0:01:46.98,0:01:48.30,Default,,0,0,0,,Anh có nhớ cái mũ không?
+Dialogue: 0,0:01:48.38,0:01:49.22,Default,,0,0,0,,Không. Sao thế?
+Dialogue: 0,0:01:49.30,0:01:52.18,Default,,0,0,0,,Những người dùng nó\Ncó vẻ đều được những thứ hay ho,
+Dialogue: 0,0:01:52.26,0:01:53.98,Default,,0,0,0,,như bố và chương trình tivi
+Dialogue: 0,0:01:54.10,0:01:55.22,Default,,0,0,0,,hay mẹ với công việc ấy.
+Dialogue: 0,0:01:55.70,0:01:57.54,Default,,0,0,0,,Còn anh chỉ tạo ra\Nmấy mánh tiệc tùng vớ vẩn.
+Dialogue: 0,0:01:57.62,0:01:58.90,Default,,0,0,0,,Quan trọng gì đâu, Darwin.
+Dialogue: 0,0:01:58.98,0:02:00.50,Default,,0,0,0,,Anh rất vui\Nđược thấy mặt sau của nó.
+Dialogue: 0,0:02:00.58,0:02:03.18,Default,,0,0,0,,Làm gì cũng thành công\Nthì còn gì là lạc thú cuộc đời nữa.
+Dialogue: 0,0:02:03.26,0:02:04.22,Default,,0,0,0,,Hơn nữa...
+Dialogue: 0,0:02:04.30,0:02:06.14,Default,,0,0,0,,đôi khi trong đời,\Nta phải tự tạo vận may!
+Dialogue: 0,0:02:06.42,0:02:08.26,Default,,0,0,0,,PHÒNG THỂ DỤC
+Dialogue: 0,0:02:09.54,0:02:11.86,Default,,0,0,0,,Thật tuyệt khi lại thất bại.
+Dialogue: 0,0:02:12.30,0:02:13.22,Default,,0,0,0,,PHÒNG THÍ NGHIỆM
+Dialogue: 0,0:02:13.34,0:02:16.02,Default,,0,0,0,,Một chút thành công, một mớ thất bại,
+Dialogue: 0,0:02:16.10,0:02:18.38,Default,,0,0,0,,trộn với nhau,\Nđấy chính là cuộc sống...
+Dialogue: 0,0:02:20.38,0:02:22.30,Default,,0,0,0,,Thấy không? Đâu có tệ tới mức đó.
+Dialogue: 0,0:02:22.42,0:02:24.14,Default,,0,0,0,,Anh vừa diệt cả trại kiến rồi đó.
+Dialogue: 0,0:02:28.14,0:02:28.98,Default,,0,0,0,,Không sao mà!
+Dialogue: 0,0:02:29.06,0:02:30.86,Default,,0,0,0,,Đời tuyệt lắm, Darwin!
+Dialogue: 0,0:02:33.30,0:02:36.22,Default,,0,0,0,,Vậy ý anh là,\Nanh vui khi thất bại sao?
+Dialogue: 0,0:02:36.30,0:02:37.58,Default,,0,0,0,,Chính nó.
+Dialogue: 0,0:02:37.66,0:02:39.74,Default,,0,0,0,,Khó khăn mới khiến cho\Nvinh quang ngọt ngào.
+Dialogue: 0,0:02:39.82,0:02:41.50,Default,,0,0,0,,Hơn nữa, anh vẫn sống tốt mà.
+Dialogue: 0,0:02:46.22,0:02:48.78,Default,,0,0,0,,Bơ dập mặt,\Ngiống như ông chú Eddie tội nghiệp.
+Dialogue: 0,0:02:48.86,0:02:49.94,Default,,0,0,0,,Cậu thì biết gì chứ...
+Dialogue: 0,0:02:50.02,0:02:51.70,Default,,0,0,0,,bữa trưa của tớ rớt trên sàn rồi.
+Dialogue: 0,0:02:51.78,0:02:53.66,Default,,0,0,0,,Gã hài hước nào làm thế ấy nhỉ?
+Dialogue: 0,0:02:56.54,0:02:59.18,Default,,0,0,0,,Và em biết điều tuyệt nhất\Ncủa thất bại là gì không, Darwin?
+Dialogue: 0,0:02:59.26,0:03:00.18,Default,,0,0,0,,Không.
+Dialogue: 0,0:03:01.38,0:03:03.34,Default,,0,0,0,,Nó sẽ tạo khiếu hài hước cho em.
+Dialogue: 0,0:03:08.38,0:03:09.98,Default,,0,0,0,,Mình đang đùa ai chứ?
+Dialogue: 0,0:03:10.50,0:03:13.66,Default,,0,0,0,,Anh chẳng là gì\Nkhi không có cái mũ của anh!
+Dialogue: 0,0:03:13.98,0:03:15.54,Default,,0,0,0,,Anh muốn lấy lại nó!
+Dialogue: 0,0:03:16.18,0:03:17.10,Default,,0,0,0,,Anh cần nó!
+Dialogue: 0,0:03:17.18,0:03:18.90,Default,,0,0,0,,Nhưng anh cần nó hơn,
+Dialogue: 0,0:03:18.98,0:03:21.50,Default,,0,0,0,,vì anh cần phải thắng chương trình.
+Dialogue: 0,0:03:21.58,0:03:23.30,Default,,0,0,0,,Em cần nó để được thăng chức,
+Dialogue: 0,0:03:23.38,0:03:25.02,Default,,0,0,0,,nó quan trọng hơn chương trình nhiều.
+Dialogue: 0,0:03:25.10,0:03:26.54,Default,,0,0,0,,Nhưng nếu thắng chương trình này,
+Dialogue: 0,0:03:26.62,0:03:28.06,Default,,0,0,0,,anh sẽ có được xuồng cao tốc!
+Dialogue: 0,0:03:28.14,0:03:30.30,Default,,0,0,0,,Thế thì sẽ tuyệt làm sao!
+Dialogue: 0,0:03:30.58,0:03:32.02,Default,,0,0,0,,Richard, anh có dùng bao giờ đâu.
+Dialogue: 0,0:03:32.14,0:03:36.06,Default,,0,0,0,,Nicole, nếu anh thắng được xuồng cao tốc,\Nanh sẽ dùng nó.
+Dialogue: 0,0:03:36.14,0:03:39.02,Default,,0,0,0,,Anh phải hiểu,\Nem làm vậy là vì lợi ích chung.
+Dialogue: 0,0:03:39.10,0:03:41.18,Default,,0,0,0,,Thắng cái xuồng cao tốc\Nchỉ tốt cho mình anh thôi
+Dialogue: 0,0:03:41.26,0:03:43.26,Default,,0,0,0,,chứ không phải cho gia đình mình.
+Dialogue: 0,0:03:45.62,0:03:46.66,Default,,0,0,0,,Em nói đúng.
+Dialogue: 0,0:03:46.98,0:03:48.30,Default,,0,0,0,,Anh xin lỗi, Nicole.
+Dialogue: 0,0:03:48.42,0:03:50.90,Default,,0,0,0,,Anh không biết anh bị sao nữa.
+Dialogue: 0,0:03:51.02,0:03:52.22,Default,,0,0,0,,Không sao đâu.
+Dialogue: 0,0:03:52.30,0:03:54.30,Default,,0,0,0,,Nhưng mà, anh giấu cái mũ ở đâu rồi?
+Dialogue: 0,0:03:54.38,0:03:55.54,Default,,0,0,0,,Trong túi này.
+Dialogue: 0,0:03:58.86,0:03:59.70,Default,,0,0,0,,Không, đợi đã!
+Dialogue: 0,0:03:59.78,0:04:03.14,Default,,0,0,0,,Thực ra, nó ở... trong túi này.
+Dialogue: 0,0:04:03.90,0:04:05.82,Default,,0,0,0,,Anh định lừa em.
+Dialogue: 0,0:04:05.90,0:04:07.06,Default,,0,0,0,,Anh xin lỗi.
+Dialogue: 0,0:04:07.14,0:04:10.34,Default,,0,0,0,,Anh đoán là cái mũ\Nảnh hưởng đến anh nhiều hơn anh nghĩ.
+Dialogue: 0,0:04:11.42,0:04:13.30,Default,,0,0,0,,Cảm ơn anh đã nói thật, anh yêu.
+Dialogue: 0,0:04:15.18,0:04:17.46,Default,,0,0,0,,Đó quả là phần phỏng vấn tuyệt vời.
+Dialogue: 0,0:04:17.54,0:04:19.02,Default,,0,0,0,,Còn... một chuyện này nữa.
+Dialogue: 0,0:04:19.10,0:04:21.46,Default,,0,0,0,,Cô hiểu là\Nnếu nhận được công việc này,
+Dialogue: 0,0:04:21.58,0:04:24.10,Default,,0,0,0,,cô sẽ không được đội\Ncái mũ giấy đó nữa chứ?
+Dialogue: 0,0:04:25.10,0:04:26.10,Default,,0,0,0,,Tất nhiên rồi.
+Dialogue: 0,0:04:26.18,0:04:29.22,Default,,0,0,0,,Nhưng nó không phải bằng giấy,\Nmà là bằng giấy bạc.
+Dialogue: 0,0:04:29.90,0:04:30.94,Default,,0,0,0,,Không.
+Dialogue: 0,0:04:31.02,0:04:33.18,Default,,0,0,0,,Tôi khá chắc đó là mũ bằng giấy,\Nđược sơn bạc.
+Dialogue: 0,0:04:33.26,0:04:34.10,Default,,0,0,0,,Sao cơ?
+Dialogue: 0,0:04:35.06,0:04:36.58,Default,,0,0,0,,Tôi có thể bật tivi không?
+Dialogue: 0,0:04:37.62,0:04:38.46,Default,,0,0,0,,Tất nhiên?
+Dialogue: 0,0:04:38.94,0:04:42.06,Default,,0,0,0,,{\i1}...và anh ấy{\i0}\N{\i1}đã thắng chiếc xuồng cao tốc!{\i0}
+Dialogue: 0,0:04:42.14,0:04:43.94,Default,,0,0,0,,{\i1}Hoan hô!{\i0}
+Dialogue: 0,0:04:44.02,0:04:45.30,Default,,0,0,0,,THẮNG HAY THUA
+Dialogue: 0,0:04:58.06,0:05:00.10,Default,,0,0,0,,Thế sẽ không ảnh hưởng\Ntới cơ hội của tôi nhỉ?
+Dialogue: 0,0:05:00.78,0:05:01.82,Default,,0,0,0,,Cô nghĩ sao nào?
+Dialogue: 0,0:05:03.14,0:05:04.30,Default,,0,0,0,,Của anh!
+Dialogue: 0,0:05:04.38,0:05:05.22,Default,,0,0,0,,Không, của em!
+Dialogue: 0,0:05:05.30,0:05:07.10,Default,,0,0,0,,Trả lại đây! Trả lại đây ngay!
+Dialogue: 0,0:05:07.18,0:05:08.14,Default,,0,0,0,,Của con!
+Dialogue: 0,0:05:08.54,0:05:10.34,Default,,0,0,0,,Vì nó mà em bị mất việc đấy!
+Dialogue: 0,0:05:10.42,0:05:11.34,Default,,0,0,0,,Của anh!
+Dialogue: 0,0:05:11.62,0:05:12.74,Default,,0,0,0,,Em cần nó!
+Dialogue: 0,0:05:12.82,0:05:14.46,Default,,0,0,0,,Nhưng mai anh sẽ thi\N{\i1}Dù có mũ hay không!{\i0}
+Dialogue: 0,0:05:14.54,0:05:15.66,Default,,0,0,0,,- Trả...\N- Nó...
+Dialogue: 0,0:05:15.78,0:05:16.62,Default,,0,0,0,,Đây!
+Dialogue: 0,0:05:16.70,0:05:17.66,Default,,0,0,0,,Thôi đi!
+Dialogue: 0,0:05:18.74,0:05:20.34,Default,,0,0,0,,Nhìn mọi người thành gì rồi đi!
+Dialogue: 0,0:05:20.42,0:05:22.86,Default,,0,0,0,,Chiếc mũ ngu ngốc này\Nkhiến cả nhà điên rồi!
+Dialogue: 0,0:05:22.98,0:05:24.46,Default,,0,0,0,,Thực ra, nó là mũ bảo hiểm.
+Dialogue: 0,0:05:24.54,0:05:26.18,Default,,0,0,0,,Nó không phải\Nmũ bảo hiểm hay mũ gì cả!
+Dialogue: 0,0:05:26.26,0:05:27.54,Default,,0,0,0,,Chỉ là mảnh giấy bạc thôi!
+Dialogue: 0,0:05:27.62,0:05:30.10,Default,,0,0,0,,Và nó đang chia rẽ gia đình này đấy!
+Dialogue: 0,0:05:30.18,0:05:31.02,Default,,0,0,0,,Nhìn mọi người đi!
+Dialogue: 0,0:05:31.10,0:05:33.30,Default,,0,0,0,,Cư xử như động vật vậy!
+Dialogue: 0,0:05:34.90,0:05:36.10,Default,,0,0,0,,Anais nói đúng.
+Dialogue: 0,0:05:36.18,0:05:38.22,Default,,0,0,0,,Cái mũ bảo hiểm đó\Nthật sự ảnh hưởng tới chúng ta.
+Dialogue: 0,0:05:38.30,0:05:41.74,Default,,0,0,0,,Cứ như nó có phép thuật\Nkiểm soát những người đội nó vậy.
+Dialogue: 0,0:05:41.82,0:05:44.26,Default,,0,0,0,,Vì bố mẹ không muốn nó nữa,\Nnên con sẽ lấy lại.
+Dialogue: 0,0:05:44.34,0:05:45.18,Default,,0,0,0,,Không được!
+Dialogue: 0,0:05:45.26,0:05:46.66,Default,,0,0,0,,Em và Darwin đã nói chuyện,
+Dialogue: 0,0:05:46.74,0:05:49.18,Default,,0,0,0,,và bọn em quyết định là\Nnó phải bị tiêu hủy.
+Dialogue: 0,0:05:49.30,0:05:50.22,Default,,0,0,0,,Sao cơ?
+Dialogue: 0,0:05:50.30,0:05:52.34,Default,,0,0,0,,Không được!\NKhông có nó anh chẳng là gì cả!
+Dialogue: 0,0:05:52.42,0:05:54.46,Default,,0,0,0,,Xin lỗi con yêu, nhưng Anais nói đúng.
+Dialogue: 0,0:05:54.54,0:05:57.46,Default,,0,0,0,,- Anh dùng một lần nữa được không?\N- Không!
+Dialogue: 0,0:05:57.54,0:05:58.66,Default,,0,0,0,,- Đừng động vào nó!\N- Nào!
+Dialogue: 0,0:05:58.74,0:06:00.14,Default,,0,0,0,,Không! Nó là của con!
+Dialogue: 0,0:06:00.94,0:06:02.30,Default,,0,0,0,,Không! Mũ bảo hiểm của con!
+Dialogue: 0,0:06:02.42,0:06:03.50,Default,,0,0,0,,Anh bình tĩnh đi.
+Dialogue: 0,0:06:03.58,0:06:05.86,Default,,0,0,0,,Nó chỉ là cái xô\Nbằng giấy bạc thôi mà.
+Dialogue: 0,0:06:06.42,0:06:07.74,Default,,0,0,0,,Trả lại đây! Mũ của con!
+Dialogue: 0,0:06:15.42,0:06:16.86,Default,,0,0,0,,Sao không bỏ vào thùng rác cho rồi?
+Dialogue: 0,0:06:16.94,0:06:18.62,Default,,0,0,0,,Vì họ sẽ lôi nó ra cho mà xem.
+Dialogue: 0,0:06:18.74,0:06:22.58,Default,,0,0,0,,Ta phải mang nó tới\Nthùng rác của mọi thùng rác... Bãi rác.
+Dialogue: 0,0:06:25.98,0:06:27.34,Default,,0,0,0,,Ta không thể xé nó sao?
+Dialogue: 0,0:06:27.42,0:06:29.50,Default,,0,0,0,,Anh đã bao giờ thử xé giấy bạc chưa?
+Dialogue: 0,0:06:29.58,0:06:30.62,Default,,0,0,0,,Nghe ghê lắm.
+Dialogue: 0,0:06:30.74,0:06:32.22,Default,,0,0,0,,Vậy ta sẽ làm gì với nó đây?
+Dialogue: 0,0:06:32.30,0:06:33.86,Default,,0,0,0,,Ném vào máy nghiền rác.
+Dialogue: 0,0:06:42.06,0:06:43.18,Default,,0,0,0,,Em nghe thấy không?
+Dialogue: 0,0:06:43.26,0:06:44.10,Default,,0,0,0,,Gì cơ?
+Dialogue: 0,0:06:44.18,0:06:45.22,Default,,0,0,0,,Tiếng động đó.
+Dialogue: 0,0:06:45.70,0:06:47.98,Default,,0,0,0,,Nghe như tiếng một con mèo\Nmuốn nói từ "rắn".
+Dialogue: 0,0:06:48.06,0:06:48.90,Default,,0,0,0,,Rắn.
+Dialogue: 0,0:06:49.66,0:06:51.30,Default,,0,0,0,,Chắc là gió thôi.
+Dialogue: 0,0:06:51.38,0:06:52.22,Default,,0,0,0,,Có lẽ thế.
+Dialogue: 0,0:06:52.30,0:06:55.22,Default,,0,0,0,,Không biết cái mũ may mắn này\Nthì có gì mà ghê gớm thế.
+Dialogue: 0,0:06:55.30,0:06:56.78,Default,,0,0,0,,Anh thấy nó cũng bình thường mà.
+Dialogue: 0,0:06:57.22,0:06:59.02,Default,,0,0,0,,Nhìn này, nhẫn vàng.
+Dialogue: 0,0:06:59.14,0:07:01.14,Default,,0,0,0,,Nhìn này... vòng cổ ngọc trai!
+Dialogue: 0,0:07:01.22,0:07:03.54,Default,,0,0,0,,Chà! Vòng kim cương nữa!
+Dialogue: 0,0:07:03.62,0:07:05.42,Default,,0,0,0,,Và nó còn có chữ "Darwin"!
+Dialogue: 0,0:07:07.10,0:07:07.94,Default,,0,0,0,,Đi thôi.
+Dialogue: 0,0:07:08.30,0:07:09.86,Default,,0,0,0,,Ta sắp tới nơi rồi.
+Dialogue: 0,0:07:12.34,0:07:14.82,Default,,0,0,0,,Anh chịu thôi Anais.
+Dialogue: 0,0:07:14.90,0:07:16.58,Default,,0,0,0,,Nặng quá.
+Dialogue: 0,0:07:16.66,0:07:18.90,Default,,0,0,0,,Đưa mũ bảo hiểm cho em.\NEm sẽ xử lý.
+Dialogue: 0,0:07:19.02,0:07:19.90,Default,,0,0,0,,Không!
+Dialogue: 0,0:07:19.98,0:07:21.18,Default,,0,0,0,,Đây là việc của đàn ông.
+Dialogue: 0,0:07:21.46,0:07:23.70,Default,,0,0,0,,Em... em chỉ là một cô bé thôi.
+Dialogue: 0,0:07:23.78,0:07:26.22,Default,,0,0,0,,Mũ bảo hiểm này\Nlà gánh nặng anh mang.
+Dialogue: 0,0:07:28.14,0:07:29.50,Default,,0,0,0,,Nhưng em có thể vác anh đi.
+Dialogue: 0,0:07:45.42,0:07:46.26,Default,,0,0,0,,Rồi đó.
+Dialogue: 0,0:07:46.34,0:07:47.98,Default,,0,0,0,,Em xong việc rồi.
+Dialogue: 0,0:07:48.06,0:07:49.26,Default,,0,0,0,,Giờ đến anh.
+Dialogue: 0,0:07:49.34,0:07:51.78,Default,,0,0,0,,Ném thứ ngu xuẩn đó vào máy nghiền đi.
+Dialogue: 0,0:07:51.86,0:07:52.70,Default,,0,0,0,,Được rồi!
+Dialogue: 0,0:07:54.62,0:07:56.42,Default,,0,0,0,,Tạm biệt nhé!
+Dialogue: 0,0:07:57.94,0:07:59.46,Default,,0,0,0,,Darwin, cẩn thận!
+Dialogue: 0,0:07:59.54,0:08:00.66,Default,,0,0,0,,Trả mũ bảo hiểm cho anh!
+Dialogue: 0,0:08:00.74,0:08:02.50,Default,,0,0,0,,Mũ bảo hiểm của anh! Trả lại đây!
+Dialogue: 0,0:08:02.58,0:08:03.42,Default,,0,0,0,,Trả đây! Trả lại đây!
+Dialogue: 0,0:08:03.50,0:08:05.06,Default,,0,0,0,,Giọng anh bị sao thế?
+Dialogue: 0,0:08:05.14,0:08:06.58,Default,,0,0,0,,Anh phải ho đã.
+Dialogue: 0,0:08:07.30,0:08:08.14,Default,,0,0,0,,Tốt hơn rồi.
+Dialogue: 0,0:08:08.22,0:08:09.18,Default,,0,0,0,,Không!
+Dialogue: 0,0:08:10.02,0:08:11.26,Default,,0,0,0,,Bỏ cuộc đi, Gumball!
+Dialogue: 0,0:08:11.34,0:08:13.06,Default,,0,0,0,,Bọn em có hai đứa!\NAnh không thắng nổi đâu!
+Dialogue: 0,0:08:13.46,0:08:14.30,Default,,0,0,0,,Vậy hả?
+Dialogue: 0,0:08:16.50,0:08:18.42,Default,,0,0,0,,Chưa gì anh đã thấy được\Nsức mạnh của nó rồi!
+Dialogue: 0,0:08:18.54,0:08:19.62,Default,,0,0,0,,Không được lâu đâu!
+Dialogue: 0,0:08:19.70,0:08:20.62,Default,,0,0,0,,Nào, Darwin!
+Dialogue: 0,0:08:25.42,0:08:26.78,Default,,0,0,0,,Không ném trúng anh được đâu!
+Dialogue: 0,0:08:26.86,0:08:29.54,Default,,0,0,0,,Anh là người may mắn nhất trên đời đấy!
+Dialogue: 0,0:08:30.14,0:08:32.58,Default,,0,0,0,,Đó không phải may mắn!\NChỉ tại bọn em ném không giỏi thôi!
+Dialogue: 0,0:08:32.66,0:08:35.10,Default,,0,0,0,,Vậy thì để anh giúp nhé.
+Dialogue: 0,0:08:36.42,0:08:37.50,Default,,0,0,0,,Nào Anais!
+Dialogue: 0,0:08:37.58,0:08:39.34,Default,,0,0,0,,Ở đây thì sao mà em trượt được!
+Dialogue: 0,0:08:46.74,0:08:48.78,Default,,0,0,0,,Có cố gắng đấy, giờ tới anh.
+Dialogue: 0,0:08:48.86,0:08:51.38,Default,,0,0,0,,Nhìn kìa, máy bắn bóng tennis.
+Dialogue: 0,0:08:52.06,0:08:54.02,Default,,0,0,0,,Chúc anh tìm được máy phát điện nhé.
+Dialogue: 0,0:08:54.14,0:08:55.30,Default,,0,0,0,,Nhìn kìa...
+Dialogue: 0,0:08:55.42,0:08:56.82,Default,,0,0,0,,máy phát.
+Dialogue: 0,0:08:56.94,0:08:59.18,Default,,0,0,0,,Được rồi, có lẽ đó là phép màu thật.
+Dialogue: 0,0:08:59.26,0:09:00.14,Default,,0,0,0,,Chạy đi!
+Dialogue: 0,0:09:05.82,0:09:06.86,Default,,0,0,0,,Ta bị dồn vào góc rồi!
+Dialogue: 0,0:09:06.94,0:09:08.30,Default,,0,0,0,,Ta phải làm sao đây?
+Dialogue: 0,0:09:08.38,0:09:10.38,Default,,0,0,0,,Đưa anh cái bánh mì cũ đó.
+Dialogue: 0,0:09:10.46,0:09:11.30,Default,,0,0,0,,Sao thế?
+Dialogue: 0,0:09:11.38,0:09:14.78,Default,,0,0,0,,Đừng lo gì cả.\NNhắn với bố mẹ là anh yêu họ nhé.
+Dialogue: 0,0:09:15.14,0:09:16.22,Default,,0,0,0,,Sao cơ? Darwin, không!
+Dialogue: 0,0:09:16.34,0:09:18.82,Default,,0,0,0,,Đừng!
+Dialogue: 0,0:09:22.42,0:09:23.98,Default,,0,0,0,,Không!
+Dialogue: 0,0:09:27.82,0:09:30.42,Default,,0,0,0,,Không! Sức mạnh của mình!
+Dialogue: 0,0:09:30.54,0:09:31.78,Default,,0,0,0,,Nào, Darwin!
+Dialogue: 0,0:09:31.86,0:09:33.02,Default,,0,0,0,,Anh ấy mất mũ rồi!
+Dialogue: 0,0:09:33.10,0:09:33.94,Default,,0,0,0,,Hay quá rồi.
+Dialogue: 0,0:09:37.30,0:09:39.74,Default,,0,0,0,,Không! Đừng! Không, không!
+Dialogue: 0,0:09:39.82,0:09:42.42,Default,,0,0,0,,Gumball!
+Dialogue: 0,0:09:49.34,0:09:51.50,Default,,0,0,0,,Sắp... tóm... được rồi.
+Dialogue: 0,0:09:51.58,0:09:53.90,Default,,0,0,0,,Cái... Anh bị cái gì vậy?
+Dialogue: 0,0:09:53.98,0:09:55.42,Default,,0,0,0,,Mũ bảo hiểm của mình...
+Dialogue: 0,0:09:55.50,0:09:57.66,Default,,0,0,0,,Sắp được rồi.
+Dialogue: 0,0:09:57.74,0:09:59.02,Default,,0,0,0,,Đưa tay cho em!
+Dialogue: 0,0:09:59.10,0:10:01.14,Default,,0,0,0,,Không! Anh cần sức mạnh đó!
+Dialogue: 0,0:10:04.14,0:10:05.46,Default,,0,0,0,,Vì Chúa!
+Dialogue: 0,0:10:05.54,0:10:07.14,Default,,0,0,0,,Chỉ là mảnh giấy bạc thôi mà!
+Dialogue: 0,0:10:07.26,0:10:09.82,Default,,0,0,0,,Nhưng nghĩ tới những gì em có thể làm\Nkhi có nó mà xem.
+Dialogue: 0,0:10:12.50,0:10:13.34,Default,,0,0,0,,Hay lắm!
+Dialogue: 0,0:10:14.34,0:10:15.78,Default,,0,0,0,,Được rồi, có thể kéo anh lên rồi.
+Dialogue: 0,0:10:15.90,0:10:18.62,Default,,0,0,0,,Nghe này Gumball,\Ncái mũ đó thật sự quyền năng,
+Dialogue: 0,0:10:18.70,0:10:20.18,Default,,0,0,0,,nhưng nó cũng rất xấu xa.
+Dialogue: 0,0:10:20.26,0:10:23.30,Default,,0,0,0,,Nhìn những gì nó đã làm\Nvới anh và bố mẹ xem.
+Dialogue: 0,0:10:23.42,0:10:25.62,Default,,0,0,0,,Nhưng... không có nó,\Nanh chẳng là gì cả!
+Dialogue: 0,0:10:25.74,0:10:28.66,Default,,0,0,0,,Gumball, thiếu anh,\Nbọn em cũng chẳng là gì hết.
+Dialogue: 0,0:10:28.74,0:10:30.30,Default,,0,0,0,,Đưa em cái tay kia nào.
+Dialogue: 0,0:10:57.22,0:10:58.74,Default,,0,0,0,,- Hoan hô!\N- Hay quá!
+Dialogue: 0,0:11:05.62,0:11:08.62,Default,,0,0,0,,Richard, anh có chắc\Nđây là ý hay không?
+Dialogue: 0,0:11:08.70,0:11:10.54,Default,,0,0,0,,Tất nhiên rồi, em yêu.
+Dialogue: 0,0:11:10.62,0:11:13.14,Default,,0,0,0,,Anh đã nói là anh sẽ dùng rồi mà.
+Dialogue: 0,0:11:14.70,0:11:16.38,Default,,0,0,0,,Còn bao lâu nữa thì tới biển?
+Dialogue: 0,0:11:16.98,0:11:18.14,Default,,0,0,0,,Khoảng 150 cây số nữa.
+Dialogue: 0,0:11:26.42,0:11:29.98,Default,,0,0,0,,{\i1}Chào mừng tới WBWNA, hạng cân bán trung...{\i0}
+Dialogue: 0,0:11:33.30,0:11:34.22,Default,,0,0,0,,Anh không sao chứ?
+Dialogue: 0,0:11:34.46,0:11:36.78,Default,,0,0,0,,Ừ. Hôm nay trên trường tuyệt lắm!
+Dialogue: 0,0:11:36.90,0:11:38.82,Default,,0,0,0,,{\i1}Anh đi chơi cùng Tina.{\i0}
+Dialogue: 0,0:11:38.94,0:11:40.82,Default,,0,0,0,,{\i1}Cậu ấy dạy anh{\i0}\N{\i1}cách quyên góp tiền từ thiện.{\i0}
+Dialogue: 0,0:11:40.90,0:11:43.06,Default,,0,0,0,,- Đây là quyên tiền cho ai thế?\N- Tớ.
+Dialogue: 0,0:11:43.14,0:11:45.82,Default,,0,0,0,,{\i1}Rồi cậu ấy giúp anh{\i0}\N{\i1}xé nát bài tập về nhà.{\i0}
+Dialogue: 0,0:11:46.30,0:11:47.42,Default,,0,0,0,,{\an8}ĐIỂM F
+Dialogue: 0,0:11:47.54,0:11:49.54,Default,,0,0,0,,Cuối cùng, bọn anh cùng đi ăn trưa.
+Dialogue: 0,0:11:49.66,0:11:52.18,Default,,0,0,0,,Mình nên thử gì trước tiên nhỉ?
+Dialogue: 0,0:11:54.10,0:11:55.18,Default,,0,0,0,,Lasagna.
+Dialogue: 0,0:11:55.30,0:11:56.46,Default,,0,0,0,,Thật tuyệt vời.
+Dialogue: 0,0:11:57.50,0:11:58.34,Default,,0,0,0,,Sao nào?
+Dialogue: 0,0:11:58.42,0:11:59.94,Default,,0,0,0,,Em thấy là\Nanh đang bị bắt nạt đấy.
+Dialogue: 0,0:12:00.06,0:12:02.30,Default,,0,0,0,,Không đâu.\NBọn anh đang vui vẻ mà.
+Dialogue: 0,0:12:03.62,0:12:06.14,Default,,0,0,0,,Không. Rõ là anh bị bắt nạt rồi.
+Dialogue: 0,0:12:06.98,0:12:08.10,Default,,0,0,0,,Anh phải làm sao đây?
+Dialogue: 0,0:12:08.18,0:12:09.34,Default,,0,0,0,,Anh đừng lo.
+Dialogue: 0,0:12:09.42,0:12:10.86,Default,,0,0,0,,Em sẽ xử lý vụ này.
+Dialogue: 0,0:12:12.34,0:12:14.74,Default,,0,0,0,,Tina, cậu bắt nạt anh trai tớ,
+Dialogue: 0,0:12:14.82,0:12:18.34,Default,,0,0,0,,và giờ đã tới lúc\Ncả hai gặp mặt nói chuyện rồi đấy.
+Dialogue: 0,0:12:20.02,0:12:20.90,Default,,0,0,0,,Ngày mai hả?
+Dialogue: 0,0:12:21.50,0:12:22.50,Default,,0,0,0,,Bốn giờ chiều ư?
+Dialogue: 0,0:12:23.46,0:12:24.70,Default,,0,0,0,,Đằng sau trường á?
+Dialogue: 0,0:12:24.86,0:12:26.78,Default,,0,0,0,,Không, khoan đã! Ý tớ không phải thế!
+Dialogue: 0,0:12:29.10,0:12:29.94,Default,,0,0,0,,Thế nào rồi?
+Dialogue: 0,0:12:30.02,0:12:34.74,Default,,0,0,0,,Có vẻ vụ mặt-đối-mặt\Nđã biến thành... mặt-đối-đấm rồi.
+Dialogue: 0,0:12:34.82,0:12:35.70,Default,,0,0,0,,Sao cơ?
+Dialogue: 0,0:12:35.78,0:12:38.10,Default,,0,0,0,,Em nghĩ cậu ấy muốn\Nđánh nhau một trận với anh.
+Dialogue: 0,0:12:38.58,0:12:40.02,Default,,0,0,0,,{\i1}Anh ta ngất xỉu rồi!{\i0}
+Dialogue: 0,0:12:40.38,0:12:41.70,Default,,0,0,0,,Nào, con trai.
+Dialogue: 0,0:12:41.78,0:12:44.86,Default,,0,0,0,,Đã tới lúc bố chỉ cho con\Ncách để xử lý lũ bắt nạt rồi.
+Dialogue: 0,0:12:46.02,0:12:51.18,Default,,0,0,0,,Trong đời người đàn ông, rồi sẽ tới lúc\Nphải đứng lên bảo vệ mình.
+Dialogue: 0,0:12:51.26,0:12:55.58,Default,,0,0,0,,Nhưng không sao hết, bởi bố con\Nsẽ dạy con một kỹ thuật gia truyền
+Dialogue: 0,0:12:55.66,0:12:58.58,Default,,0,0,0,,đã giúp bố thoát nạn vô số lần.
+Dialogue: 0,0:12:59.98,0:13:01.70,Default,,0,0,0,,Kỹ thuật đánh nhau bí mật ạ?
+Dialogue: 0,0:13:01.98,0:13:06.14,Default,,0,0,0,,Đúng. Nó có tên là...\NThỏ Bật Nhảy.
+Dialogue: 0,0:13:06.22,0:13:09.22,Default,,0,0,0,,Nhưng hãy nhớ,\Ncon không được dùng nó khi tức giận.
+Dialogue: 0,0:13:09.30,0:13:11.98,Default,,0,0,0,,Con hứa, thưa bố.
+Dialogue: 0,0:13:12.06,0:13:13.26,Default,,0,0,0,,Rồi. Con sẽ làm kẻ bắt nạt.
+Dialogue: 0,0:13:13.34,0:13:14.22,Default,,0,0,0,,Vâng ạ.
+Dialogue: 0,0:13:14.30,0:13:15.62,Default,,0,0,0,,Nào. Đừng ngại.
+Dialogue: 0,0:13:15.70,0:13:17.86,Default,,0,0,0,,Tới cướp tiền ăn trưa của bố đi.
+Dialogue: 0,0:13:19.46,0:13:21.18,Default,,0,0,0,,Đừng làm hại tôi! Đừng đánh vào mặt!
+Dialogue: 0,0:13:21.26,0:13:22.94,Default,,0,0,0,,Tiền ăn trưa đây...\Nbữa trưa đây luôn!
+Dialogue: 0,0:13:23.02,0:13:25.14,Default,,0,0,0,,Cầm đi! Xin cậu, xin cậu!
+Dialogue: 0,0:13:25.66,0:13:27.26,Default,,0,0,0,,Đó là bước một.
+Dialogue: 0,0:13:27.54,0:13:30.54,Default,,0,0,0,,Và giờ là Thỏ Bật Nhảy.
+Dialogue: 0,0:13:36.94,0:13:38.66,Default,,0,0,0,,Chẳng giúp ích gì mấy.
+Dialogue: 0,0:13:38.74,0:13:39.62,Default,,0,0,0,,Anh nói phải.
+Dialogue: 0,0:13:39.70,0:13:42.50,Default,,0,0,0,,Em nghĩ ta cần sự giúp đỡ\Ncủa người lớn thực thụ.
+Dialogue: 0,0:13:44.46,0:13:46.06,Default,,0,0,0,,Vậy là, tư vấn viên học đường.
+Dialogue: 0,0:13:46.38,0:13:48.06,Default,,0,0,0,,Danh xưng nghe hơi sợ nhỉ?
+Dialogue: 0,0:13:48.14,0:13:51.02,Default,,0,0,0,,Nhưng hai cái đầu bé nhỏ đừng sợ.
+Dialogue: 0,0:13:51.10,0:13:54.50,Default,,0,0,0,,Hãy coi tôi như một người bạn,\Nngười đồng hành,
+Dialogue: 0,0:13:54.58,0:13:58.62,Default,,0,0,0,,là anh bạn cùng đi\Ntrên chuyến hành trình điên rồ tên là...
+Dialogue: 0,0:13:59.18,0:14:00.50,Default,,0,0,0,,cuộc đời.
+Dialogue: 0,0:14:00.58,0:14:02.30,Default,,0,0,0,,Giờ hãy nói xem, em đang sợ gì?
+Dialogue: 0,0:14:02.42,0:14:03.74,Default,,0,0,0,,- Em ổn ạ.\N- Không đâu!
+Dialogue: 0,0:14:03.82,0:14:05.06,Default,,0,0,0,,Anh ấy đang bị bắt nạt!
+Dialogue: 0,0:14:06.34,0:14:08.06,Default,,0,0,0,,Bị bắt nạt ghê lắm đây nhỉ?
+Dialogue: 0,0:14:08.14,0:14:09.94,Default,,0,0,0,,Thường thì,
+Dialogue: 0,0:14:10.02,0:14:13.90,Default,,0,0,0,,mồm miệng hơn nắm đấm.
+Dialogue: 0,0:14:14.10,0:14:15.42,Default,,0,0,0,,Bỏ tay xuống nào.
+Dialogue: 0,0:14:15.50,0:14:16.94,Default,,0,0,0,,Hãy cùng thiền định.
+Dialogue: 0,0:14:17.02,0:14:18.14,Default,,0,0,0,,KHU VỰC KHÔNG BẮT NẠT
+Dialogue: 0,0:14:24.86,0:14:26.82,Default,,0,0,0,,Nói cho tôi biết, ai bắt nạt em?
+Dialogue: 0,0:14:26.90,0:14:28.10,Default,,0,0,0,,Khủng long Tina ạ.
+Dialogue: 0,0:14:28.58,0:14:29.78,Default,,0,0,0,,Khủng long Tina ư?
+Dialogue: 0,0:14:33.94,0:14:35.42,Default,,0,0,0,,Đừng bảo là hai đứa đã gặp tôi nhé.
+Dialogue: 0,0:14:36.30,0:14:38.38,Default,,0,0,0,,Chẳng giúp được gì cả.
+Dialogue: 0,0:14:38.46,0:14:39.46,Default,,0,0,0,,Không đời nào!
+Dialogue: 0,0:14:39.58,0:14:40.98,Default,,0,0,0,,Gumball sẽ đấu với Tina sao?
+Dialogue: 0,0:14:41.06,0:14:42.26,Default,,0,0,0,,Tina sẽ nghiền nát cậu ta!
+Dialogue: 0,0:14:42.34,0:14:43.98,Default,,0,0,0,,- Cậu ta tiêu rồi!\N- Cậu ấy sẽ bị lột da!
+Dialogue: 0,0:14:44.06,0:14:46.98,Default,,0,0,0,,Đây sẽ là trận đấu vĩ đại nhất!
+Dialogue: 0,0:14:47.10,0:14:49.02,Default,,0,0,0,,Chuyện này bắt đầu mất kiểm soát rồi.
+Dialogue: 0,0:14:49.10,0:14:50.58,Default,,0,0,0,,Đừng lo. Để em.
+Dialogue: 0,0:14:51.02,0:14:53.38,Default,,0,0,0,,Thôi nào! Các cậu bị sao thế?
+Dialogue: 0,0:14:53.46,0:14:56.22,Default,,0,0,0,,Bao nhiêu người trong các cậu\Nđã bị Tina bắt nạt chứ?
+Dialogue: 0,0:14:57.06,0:14:57.90,Default,,0,0,0,,Có lẽ thế.
+Dialogue: 0,0:14:57.98,0:14:59.54,Default,,0,0,0,,- Chắc vậy.\N- Tớ nữa.
+Dialogue: 0,0:14:59.66,0:15:04.54,Default,,0,0,0,,Các cậu không biết rằng nếu đoàn kết,\Nta có thể đánh bại Tina triệt để sao?
+Dialogue: 0,0:15:06.34,0:15:09.46,Default,,0,0,0,,Và sẽ không ai bị bắt nạt nữa!
+Dialogue: 0,0:15:09.54,0:15:10.46,Default,,0,0,0,,- Phải rồi!\N- Đúng lắm!
+Dialogue: 0,0:15:10.54,0:15:13.50,Default,,0,0,0,,- Ta còn có thể ngăn Trái đất nóng lên!\N- Hay quá!
+Dialogue: 0,0:15:13.62,0:15:15.30,Default,,0,0,0,,Và đem lại hòa bình cho thế giới!
+Dialogue: 0,0:15:15.38,0:15:16.30,Default,,0,0,0,,- Phải lắm!\N- Đúng rồi!
+Dialogue: 0,0:15:16.38,0:15:18.74,Default,,0,0,0,,Và biến trường thành nơi cho\Ncá heo trong rừng nhiệt đới
+Dialogue: 0,0:15:18.82,0:15:20.46,Default,,0,0,0,,để chúng hết bị hói!
+Dialogue: 0,0:15:20.54,0:15:21.54,Default,,0,0,0,,- Phải!\N- Hay quá!
+Dialogue: 0,0:15:22.38,0:15:23.22,Default,,0,0,0,,Anais?
+Dialogue: 0,0:15:23.30,0:15:24.26,Default,,0,0,0,,Xin lỗi, Gumball.
+Dialogue: 0,0:15:24.34,0:15:26.06,Default,,0,0,0,,Quyền lực đã tới tay em!
+Dialogue: 0,0:15:26.14,0:15:27.78,Default,,0,0,0,,Hẹn gặp lại anh ở Đồi Capitol!
+Dialogue: 0,0:15:27.86,0:15:29.62,Default,,0,0,0,,Chúc may mắn với trận đấu nhé!
+Dialogue: 0,0:15:31.50,0:15:32.58,Default,,0,0,0,,Anh đây rồi.
+Dialogue: 0,0:15:33.02,0:15:33.86,Default,,0,0,0,,Darwin!
+Dialogue: 0,0:15:33.94,0:15:35.90,Default,,0,0,0,,Lẽ ra em phải ở đây\Nkhi bạn thân của em
+Dialogue: 0,0:15:35.98,0:15:36.82,Default,,0,0,0,,sắp bị xé xác bởi...
+Dialogue: 0,0:15:38.70,0:15:40.18,Default,,0,0,0,,Đi theo em!
+Dialogue: 0,0:15:45.86,0:15:50.50,Default,,0,0,0,,Hãy chiên ngưỡng\Nbộ giáp siêu sức mạnh chống bắt nạt!
+Dialogue: 0,0:15:55.34,0:15:56.78,Default,,0,0,0,,PHÒNG THỂ DỤC
+Dialogue: 0,0:15:59.38,0:16:00.70,Default,,0,0,0,,Anh thích lắm!
+Dialogue: 0,0:16:07.50,0:16:09.06,Default,,0,0,0,,Trông được đấy.
+Dialogue: 0,0:16:09.18,0:16:10.50,Default,,0,0,0,,Giờ thì xem nhé.
+Dialogue: 0,0:16:10.58,0:16:16.22,Default,,0,0,0,,Trong này có quần bọc giấy bong bóng nảy,\Nvà có máy MP3 như tiêu chuẩn.
+Dialogue: 0,0:16:22.58,0:16:23.74,Default,,0,0,0,,Và không chỉ có thế.
+Dialogue: 0,0:16:23.82,0:16:27.66,Default,,0,0,0,,Dây điện ở đây vận hành\Nthiết bị siêu phản công nữa.
+Dialogue: 0,0:16:27.74,0:16:29.18,Default,,0,0,0,,Đừng, đợi đã!
+Dialogue: 0,0:16:29.26,0:16:32.62,Default,,0,0,0,,Anh chỉ có một lần sử dụng thôi,\Nnên hãy đợi tới đúng lúc!
+Dialogue: 0,0:16:32.70,0:16:33.82,Default,,0,0,0,,Được rồi.
+Dialogue: 0,0:16:33.90,0:16:37.42,Default,,0,0,0,,Và cuối cùng nhưng không kém quan trọng,\Nlà tua rua!
+Dialogue: 0,0:16:37.50,0:16:38.38,Default,,0,0,0,,Thứ này làm gì vậy?
+Dialogue: 0,0:16:38.46,0:16:40.02,Default,,0,0,0,,Di chuyển tay đi.
+Dialogue: 0,0:16:42.06,0:16:43.66,Default,,0,0,0,,Tua rua.
+Dialogue: 0,0:16:43.74,0:16:46.58,Default,,0,0,0,,Được rồi. Tới lúc thử nghiệm rồi.
+Dialogue: 0,0:16:46.66,0:16:48.18,Default,,0,0,0,,- Sẵn sàng chưa?\N- Rồi.
+Dialogue: 0,0:16:53.50,0:16:54.82,Default,,0,0,0,,Anh thấy thế nào?
+Dialogue: 0,0:16:56.42,0:16:57.26,Default,,0,0,0,,Sao cơ?
+Dialogue: 0,0:16:58.66,0:17:00.22,Default,,0,0,0,,Cứ như bị đập bằng gậy vậy.
+Dialogue: 0,0:17:01.46,0:17:02.62,Default,,0,0,0,,Chẳng giúp ích gì cả.
+Dialogue: 0,0:17:02.70,0:17:03.62,Default,,0,0,0,,Không sao.
+Dialogue: 0,0:17:03.70,0:17:05.54,Default,,0,0,0,,Ta có thể làm lại để nó tốt hơn,
+Dialogue: 0,0:17:05.62,0:17:07.22,Default,,0,0,0,,nhanh hơn, và mạnh hơn!
+Dialogue: 0,0:17:07.30,0:17:08.94,Default,,0,0,0,,Bắt tay vào việc thôi!
+Dialogue: 0,0:17:11.34,0:17:12.18,Default,,0,0,0,,Quá muộn rồi.
+Dialogue: 0,0:17:13.70,0:17:14.74,Default,,0,0,0,,Em biết sao không?
+Dialogue: 0,0:17:14.82,0:17:16.38,Default,,0,0,0,,Chắc sẽ không tệ đến thế đâu.
+Dialogue: 0,0:17:16.46,0:17:18.26,Default,,0,0,0,,Anh sẽ gặp Tina trong không khí yên lặng,
+Dialogue: 0,0:17:18.34,0:17:21.90,Default,,0,0,0,,bình tĩnh, và nói chuyện\Nnhư những người văn minh.
+Dialogue: 0,0:17:21.98,0:17:22.82,Default,,0,0,0,,- Phải rồi!\N- Đúng!
+Dialogue: 0,0:17:22.98,0:17:24.42,Default,,0,0,0,,Ý này hay đấy!
+Dialogue: 0,0:17:24.50,0:17:25.82,Default,,0,0,0,,Đánh! Đánh! Đánh đi!
+Dialogue: 0,0:17:25.90,0:17:26.74,Default,,0,0,0,,Đánh! Đánh đi!
+Dialogue: 0,0:17:26.82,0:17:29.22,Default,,0,0,0,,Ý này thật tệ.
+Dialogue: 0,0:17:29.70,0:17:31.14,Default,,0,0,0,,Chuyện gì thế này?
+Dialogue: 0,0:17:31.22,0:17:33.54,Default,,0,0,0,,Có cô ở đây thì không đánh đấm gì hết.
+Dialogue: 0,0:17:33.62,0:17:35.30,Default,,0,0,0,,Trò Gumball Watterson.
+Dialogue: 0,0:17:35.46,0:17:36.98,Default,,0,0,0,,Cô phải biết chứ.
+Dialogue: 0,0:17:37.46,0:17:38.66,Default,,0,0,0,,Cảm ơn cô Simian.
+Dialogue: 0,0:17:38.78,0:17:40.78,Default,,0,0,0,,Suýt thì em phải\Nđánh nhau với khủng long.
+Dialogue: 0,0:17:40.86,0:17:42.58,Default,,0,0,0,,Xin cô, phạt em đi.
+Dialogue: 0,0:17:42.70,0:17:45.30,Default,,0,0,0,,{\an8}Có lẽ là được...\Nsau khi cô uống cà phê xong.
+Dialogue: 0,0:17:45.38,0:17:46.38,Default,,0,0,0,,{\an8}TÔI YÊU BẢN THÂN
+Dialogue: 0,0:17:46.50,0:17:47.70,Default,,0,0,0,,Nhưng cô Simian, Tina...
+Dialogue: 0,0:17:47.82,0:17:49.98,Default,,0,0,0,,Uống xong cà phê đã.
+Dialogue: 0,0:17:50.78,0:17:51.94,Default,,0,0,0,,Cô Simian,
+Dialogue: 0,0:17:52.02,0:17:53.70,Default,,0,0,0,,cô là hi vọng cuối cùng của em!
+Dialogue: 0,0:17:53.78,0:17:54.78,Default,,0,0,0,,Xin cô!
+Dialogue: 0,0:17:56.50,0:17:58.14,Default,,0,0,0,,Đánh! Đánh! Đánh đi!
+Dialogue: 0,0:17:58.22,0:17:59.74,Default,,0,0,0,,Đánh! Đánh đi!
+Dialogue: 0,0:18:04.06,0:18:06.54,Default,,0,0,0,,Gumball đâu rồi?
+Dialogue: 0,0:18:06.86,0:18:07.78,Default,,0,0,0,,- Đây.\N- Ở đây.
+Dialogue: 0,0:18:08.26,0:18:09.46,Default,,0,0,0,,Mình phải làm gì đây?
+Dialogue: 0,0:18:09.54,0:18:10.46,Default,,0,0,0,,Phải làm gì đây?
+Dialogue: 0,0:18:10.54,0:18:14.06,Default,,0,0,0,,Dùng Thỏ Bật Nhảy đi con trai.
+Dialogue: 0,0:18:14.18,0:18:18.82,Default,,0,0,0,,Con trai. Con trai. Con trai.
+Dialogue: 0,0:18:18.90,0:18:20.38,Default,,0,0,0,,Bố? Bố làm gì ở đây vậy?
+Dialogue: 0,0:18:20.50,0:18:23.14,Default,,0,0,0,,Sao bố có thể bỏ lỡ\Ntrận đấu lớn thế này được.
+Dialogue: 0,0:18:24.78,0:18:26.46,Default,,0,0,0,,Gumball!
+Dialogue: 0,0:18:26.58,0:18:29.42,Default,,0,0,0,,Tới lúc đối mặt như đàn ông rồi.
+Dialogue: 0,0:18:34.70,0:18:36.14,Default,,0,0,0,,Gumball!
+Dialogue: 0,0:18:36.26,0:18:37.78,Default,,0,0,0,,Đừng có chạy nữa!
+Dialogue: 0,0:18:39.38,0:18:41.46,Default,,0,0,0,,Anh chẳng hiểu em đang nói gì cả.
+Dialogue: 0,0:18:41.54,0:18:42.42,Default,,0,0,0,,Xin lỗi!
+Dialogue: 0,0:18:51.54,0:18:53.42,Default,,0,0,0,,TRƯỜNG TRUNG HỌC ELMORE
+Dialogue: 0,0:19:01.10,0:19:01.98,Default,,0,0,0,,Gumball!
+Dialogue: 0,0:19:02.86,0:19:03.98,Default,,0,0,0,,PHÒNG NỮ
+Dialogue: 0,0:19:04.06,0:19:05.18,Default,,0,0,0,,Xin lỗi nhé.
+Dialogue: 0,0:19:06.94,0:19:07.78,Default,,0,0,0,,Trời ạ!
+Dialogue: 0,0:19:08.74,0:19:09.78,Default,,0,0,0,,Xin lỗi mà!
+Dialogue: 0,0:19:09.86,0:19:10.70,Default,,0,0,0,,Xin lỗi.
+Dialogue: 0,0:19:10.78,0:19:11.62,Default,,0,0,0,,CẤM VÀO\NCHỈ DÀNH CHO GIÁO VIÊN
+Dialogue: 0,0:19:21.26,0:19:22.18,Default,,0,0,0,,Đồ mèo hèn nhát!
+Dialogue: 0,0:19:30.54,0:19:31.70,Default,,0,0,0,,Anh Small!
+Dialogue: 0,0:19:31.82,0:19:34.34,Default,,0,0,0,,Xin anh! Cho em vào!
+Dialogue: 0,0:19:35.02,0:19:35.90,Default,,0,0,0,,Tina!
+Dialogue: 0,0:19:35.98,0:19:37.62,Default,,0,0,0,,- Không!\N- Xin anh!
+Dialogue: 0,0:19:37.74,0:19:38.82,Default,,0,0,0,,- Cho em vào!\N- Không!
+Dialogue: 0,0:19:38.94,0:19:40.38,Default,,0,0,0,,- Anh Small!\N- Biến đi!
+Dialogue: 0,0:19:49.10,0:19:51.94,Default,,0,0,0,,Con có thể bỏ kính râm\Nkhi ngồi vào bàn được không?
+Dialogue: 0,0:19:52.94,0:19:53.78,Default,,0,0,0,,Vâng?
+Dialogue: 0,0:19:56.06,0:19:57.34,Default,,0,0,0,,Con bị sao thế này?
+Dialogue: 0,0:19:57.74,0:20:00.26,Default,,0,0,0,,Con... đập đầu vào cửa?
+Dialogue: 0,0:20:00.38,0:20:02.58,Default,,0,0,0,,Không phải vậy đâu.\NAnh bị bắt nạt đó ạ.
+Dialogue: 0,0:20:05.38,0:20:07.90,Default,,0,0,0,,Thật đó, con đập đầu vào cửa mà.
+Dialogue: 0,0:20:19.66,0:20:20.86,Default,,0,0,0,,Mẹ! Bình tĩnh!
+Dialogue: 0,0:20:20.94,0:20:22.46,Default,,0,0,0,,Mẹ đang bình tĩnh đây.
+Dialogue: 0,0:20:22.70,0:20:24.90,Default,,0,0,0,,Mẹ chỉ cần nói chuyện\Nvới chú Khủng long thôi con ạ.
+Dialogue: 0,0:20:24.98,0:20:26.10,Default,,0,0,0,,Gumball!
+Dialogue: 0,0:20:28.50,0:20:29.70,Default,,0,0,0,,Ngồi xuống!
+Dialogue: 0,0:20:29.78,0:20:31.82,Default,,0,0,0,,Hai đứa làm hòa ngay.
+Dialogue: 0,0:20:36.18,0:20:37.42,Default,,0,0,0,,Anh Khủng long.
+Dialogue: 0,0:20:40.98,0:20:42.02,Default,,0,0,0,,Xin chào anh Khủng long.
+Dialogue: 0,0:20:42.14,0:20:43.62,Default,,0,0,0,,Ta phải nói chuyện về con gái anh.
+Dialogue: 0,0:20:47.18,0:20:48.74,Default,,0,0,0,,Anh muốn thế chứ gì?
+Dialogue: 0,0:20:51.18,0:20:52.66,Default,,0,0,0,,Thích thì tôi chiều!
+Dialogue: 0,0:20:55.50,0:20:57.34,Default,,0,0,0,,Bố cậu đáng sợ thật đấy.
+Dialogue: 0,0:20:57.46,0:20:58.94,Default,,0,0,0,,Mẹ cậu cũng thế.
+Dialogue: 0,0:21:01.14,0:21:02.46,Default,,0,0,0,,Tina?
+Dialogue: 0,0:21:02.54,0:21:04.42,Default,,0,0,0,,Có thật là cậu\Nđang bắt nạt tớ không?
+Dialogue: 0,0:21:04.50,0:21:06.10,Default,,0,0,0,,Sao cơ? Không!
+Dialogue: 0,0:21:06.18,0:21:08.30,Default,,0,0,0,,Tớ tưởng ta đang vui vẻ mà.
+Dialogue: 0,0:21:08.42,0:21:10.66,Default,,0,0,0,,Vậy sao cậu lại đuổi theo tớ?
+Dialogue: 0,0:21:10.74,0:21:14.42,Default,,0,0,0,,Tớ chỉ muốn nói chuyện với cậu thôi,\Nnhưng cậu lại bỏ chạy.
+Dialogue: 0,0:21:17.46,0:21:19.58,Default,,0,0,0,,Ai cũng nghĩ tớ là kẻ tàn bạo,
+Dialogue: 0,0:21:19.66,0:21:21.34,Default,,0,0,0,,giống bố tớ.
+Dialogue: 0,0:21:21.42,0:21:22.78,Default,,0,0,0,,Nhưng tớ không phải thế!
+Dialogue: 0,0:21:26.14,0:21:27.46,Default,,0,0,0,,Tớ đâu có nghĩ cậu tàn bạo.
+Dialogue: 0,0:21:27.58,0:21:29.34,Default,,0,0,0,,- Thật hả?\N- Tất nhiên rồi.
+Dialogue: 0,0:21:29.42,0:21:32.66,Default,,0,0,0,,Cậu chỉ là một người bạn nguy hiểm,\Nvới sức mạnh đáng sợ thôi.
+Dialogue: 0,0:21:32.74,0:21:33.94,Default,,0,0,0,,Cảm ơn nhé!
+Dialogue: 0,0:21:34.02,0:21:35.10,Default,,0,0,0,,Nào.
+Dialogue: 0,0:21:35.18,0:21:36.14,Default,,0,0,0,,Đập tay nào.
+Dialogue: 0,0:21:39.02,0:21:40.06,Default,,0,0,0,,Một cái ôm tình bạn thì sao?
+Dialogue: 0,0:21:42.26,0:21:44.46,Default,,0,0,0,,Quá... tình rồi!
+Dialogue: 0,0:21:49.66,0:21:52.34,Default,,0,0,0,,Tôi mừng là cuối cùng ta đã đạt được\Nthỏa thuận chung.
+Dialogue: 0,0:21:52.74,0:21:53.94,Default,,0,0,0,,Tạm biệt, anh Khủng long.
+Dialogue: 0,0:22:00.26,0:22:02.98,Default,,0,0,0,,TRƯỜNG TRUNG HỌC ELMORE
+Dialogue: 0,0:22:03.10,0:22:05.42,Default,,0,0,0,,Vậy mọi chuyện giữa anh và Tina\Nđã ổn thỏa cả chưa?
+Dialogue: 0,0:22:05.54,0:22:06.38,Default,,0,0,0,,Rồi!
+Dialogue: 0,0:22:07.82,0:22:09.94,Default,,0,0,0,,Mọi thứ ổn cả.
+Dialogue: 0,0:22:44.06,0:22:46.06,Default,,0,0,0,,{\an8}Biên dịch: Jim Dang
